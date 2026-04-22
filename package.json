@@ -1,0 +1,24 @@
+{
+  "name": "vidlink-nova",
+  "version": "13.0.0",
+  "description": "Premium Streaming App",
+  "author": "Jonathan",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder --win"
+  },
+  "build": {
+    "appId": "com.vidlink.nova",
+    "win": {
+      "target": "nsis"
+    },
+    "directories": {
+      "output": "dist"
+    }
+  },
+  "devDependencies": {
+    "electron": "^29.1.0",
+    "electron-builder": "^24.13.3"
+  }
+}
